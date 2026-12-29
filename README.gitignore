@@ -1,2 +1,209 @@
-README.md
-.gitignore
+# MessVoice – Hostel Feedback Analyzer
+
+**DSA-1 Project | KLH University**
+
+**Course Code:** 26SC1203E  
+**Faculty Guide:** N ShivaKrishnan  
+**Repository:** DSA1-T6-MessVoice-Hostel-Feedback-Analyzer
+
+---
+
+## Team Members
+
+| S.No. | Name | Roll Number |
+|:---:|---|---|
+| 1 | Hema Manasvi | 2620030265 |
+| 2 | Vinaya Sri | 2620030313 |
+| 3 | Amreen | 2620030469 |
+
+---
+
+## 1. Project Abstract
+
+MessVoice – Hostel Feedback Analyzer is a data structures and algorithms-based project designed to analyze student feedback about hostel and mess facilities. It helps identify frequently reported complaints, organize feedback and analyze recurring issues using efficient algorithmic techniques. The system aims to support better understanding of student concerns and improve hostel services through data-driven analysis.
+
+## 2. Project Objectives
+
+- Collect and organize hostel and mess feedback.
+- Identify frequently reported complaints.
+- Analyze feedback using different data structures and algorithms.
+- Compare brute-force and efficient algorithmic approaches.
+- Improve the organization and analysis of student feedback.
+
+## 3. Technologies Used
+
+- **Programming Language:** Java
+- **IDE:** Visual Studio Code
+- **Version Control:** Git
+- **Repository Hosting:** GitHub
+- **Data Storage:** CSV files
+- **Algorithms:** Hashing, Recursion and Sorting
+
+## 4. Repository Structure
+
+```text
+MessVoice-Hostel-Feedback-Analyzer/
+│
+├── README.md
+├── Abstract.docx
+├── Presentation.pptx
+├── .gitignore
+│
+├── data/
+│   └── feedback.csv
+│
+├── m1-hashing/
+│   ├── BruteForce.java
+│   ├── Efficient.java
+│   ├── Test.java
+│   └── NOTES.md
+│
+├── m2-recursion/
+│   ├── BruteForce.java
+│   ├── Efficient.java
+│   ├── Test.java
+│   └── NOTES.md
+│
+├── m3-sorting/
+│   ├── BruteForce.java
+│   ├── Efficient.java
+│   ├── Test.java
+│   └── NOTES.md
+│
+├── m4-technique/
+├── m5-binary-search/
+├── m6-technique/
+│
+├── integration/
+└── report/
+```
+
+## 5. Module Description
+
+### M1 – Counting and Hashing (CO1)
+
+**Objective:** Analyze hostel feedback using counting and hashing techniques.
+
+- Brute-force approach: Basic counting technique.
+- Efficient approach: Hashing-based frequency analysis.
+- Tests: Compare the results of both approaches.
+
+### M2 – Recursion / Backtracking / Memoisation (CO2)
+
+**Objective:** Apply recursion-based techniques to solve the assigned feedback analysis problem.
+
+- Brute-force approach: Basic recursive solution.
+- Efficient approach: Optimized recursive solution using the assigned technique.
+- Tests: Verify the correctness of both implementations.
+
+### M3 – Sorting
+
+**Objective:** Arrange hostel complaint categories according to their frequency.
+
+- Brute-force approach: Bubble Sort.
+- Efficient approach: Merge Sort.
+- Tests: Compare both sorting outputs.
+- Expected result: Frequently reported complaints appear first.
+
+### M4 – Assigned Technique
+
+Implementation will be added according to the faculty-assigned technique.
+
+### M5 – Binary Search
+
+Implementation of binary search-based problem solving.
+
+### M6 – Assigned Technique
+
+Implementation will be added according to the faculty-assigned technique.
+
+## 6. How to Run the Project
+
+### Requirements
+
+- Java JDK installed.
+- Git installed.
+- Visual Studio Code.
+
+Check Java installation:
+
+```bash
+java -version
+javac -version
+```
+
+### Module 3 – Sorting
+
+Open the terminal in the main project directory.
+
+**Compile:**
+
+```bash
+javac m3-sorting/*.java
+```
+
+**Run Brute Force:**
+
+```bash
+java -cp m3-sorting BruteForce
+```
+
+**Run Efficient:**
+
+```bash
+java -cp m3-sorting Efficient
+```
+
+**Run Tests:**
+
+```bash
+java -cp m3-sorting Test
+```
+
+Note: Update the folder path in these commands if the actual GitHub folder has a different name.
+
+## 7. Algorithm Complexity
+
+| Module | Technique | Complexity |
+|---|---|---|
+| M1 | Counting and Hashing | Depends on implementation |
+| M2 | Recursion-based approach | Depends on implementation |
+| M3 Brute Force | Bubble Sort | O(n × k + k²) |
+| M3 Efficient | HashMap + Merge Sort | O(n + k log k) |
+| M5 | Binary Search | O(log n) |
+
+Here, n represents the number of feedback records and k represents the number of unique complaint categories in M3.
+
+## 8. Testing and Validation
+
+- Each module includes separate brute-force and efficient implementations.
+- Test programs are provided to verify algorithm correctness.
+- M3 includes a comparison test between Bubble Sort and Merge Sort.
+- Algorithm outputs are checked for consistency.
+
+## 9. Project Progress
+
+| Module | Technique | Status |
+|---|---|---|
+| M1 | Counting and Hashing | Completed |
+| M2 | Recursion-based technique | Completed |
+| M3 | Sorting | Implementation completed |
+| M4 | Faculty-assigned technique | Pending |
+| M5 | Binary Search | Pending |
+| M6 | Faculty-assigned technique | Pending |
+| Integration | Combined Program | Pending |
+| Final Report | Documentation | Pending |
+
+## 10. Expected Outcome
+
+The project aims to provide an organized approach to hostel feedback analysis by identifying frequently reported complaints and applying suitable data structures and algorithms. It also demonstrates the performance differences between brute-force and efficient solutions.
+
+## 11. Faculty Guide
+
+**N ShivaKrishnan**  
+KLH University
+
+---
+
+**MessVoice – Hostel Feedback Analyzer**  
+*Analyzing Feedback. Understanding Problems. Improving Hostel Services.*
