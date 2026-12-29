@@ -1,0 +1,265 @@
+MessVoice – Hostel Feedback Analyzer
+
+DSA-1 Project | KLH University
+
+Team: T6
+Faculty Guide: N ShivaKrishnan
+
+1. Team Members
+
+S. No.
+
+Name
+Roll Number
+1
+Hema Manasvi
+2620030265
+2
+Vinaya Sri
+2620030313
+3
+Amreen
+2620030469
+
+2. Project Abstract
+
+MessVoice – Hostel Feedback Analyzer is a Data Structures and Algorithms project designed to analyze student feedback about hostel mess facilities. The system processes feedback and identifies common complaints and frequently reported issues to help understand students' concerns.
+
+The project applies different data structures and algorithms to process, organize, and analyze feedback efficiently.
+
+3. Objectives
+
+Collect and process hostel mess feedback.
+
+Identify frequently reported complaints.
+
+Organize feedback into meaningful categories.
+
+Apply data structures and algorithms to analyze the feedback.
+
+Compare brute-force and efficient approaches.
+
+Improve the efficiency of feedback analysis.
+
+4. Technologies Used
+
+Programming Language: Java
+
+IDE: Visual Studio Code
+
+Version Control: Git and GitHub
+
+Data Format: CSV
+
+Concepts: Data Structures and Algorithms
+
+5. Project Folder Structure
+
+MessVoice-Hostel-Feedback-Analyzer/
+│
+├── README.md
+├── .gitignore
+│
+├── data/
+│   └── feedback.csv
+│
+├── m1-hashing/
+│   ├── BruteForce.java
+│   ├── Efficient.java
+│   ├── Test.java
+│   └── NOTES.md
+│
+├── m2-recursion/
+│   ├── BruteForce.java
+│   ├── Efficient.java
+│   ├── Test.java
+│   └── NOTES.md
+│
+├── m3-sorting/
+│   ├── BruteForce.java
+│   ├── Efficient.java
+│   ├── Test.java
+│   └── NOTES.md
+│
+├── m4-technique/
+├── m5-binary-search/
+├── m6-technique/
+│
+├── integration/
+└── report/
+
+Note: Keep only folders that exist in your repository. Update folder names to match your actual GitHub folders.
+
+6. Module Description
+
+M1 – Hashing
+
+Implementation of feedback analysis using hashing techniques. The module demonstrates the use of data structures for organizing and processing feedback.
+
+M2 – Recursion
+
+Application of recursion-based techniques to solve the assigned project problem.
+
+M3 – Sorting
+
+Sorting techniques are used to organize complaint categories based on their frequency.
+
+The implementation includes:
+
+Brute-force approach using Bubble Sort.
+
+Efficient approach using HashMap and Merge Sort.
+
+Test program to compare the outputs.
+
+M4 – Assigned Technique
+
+Implementation of the assigned DSA technique for the project.
+
+M5 – Binary Search
+
+Application of binary search for efficient searching.
+
+M6 – Assigned Technique
+
+Implementation of the assigned DSA technique for the project.
+
+7. How to Run M3
+
+Make sure Java JDK is installed on your system.
+
+Open the project folder in the VS Code terminal and execute:
+
+Compile the Java files:
+
+javac m3-sorting/*.java
+
+Run the Brute Force program:
+
+java -cp m3-sorting BruteForce
+
+Run the Efficient program:
+
+java -cp m3-sorting Efficient
+
+Run the Test program:
+
+java -cp m3-sorting Test
+
+Make sure the input file is available at:
+
+data/feedback.csv
+
+8. Algorithm Complexity – M3
+
+Let:
+
+n = Total number of feedback records.
+
+k = Number of unique complaint categories.
+
+Approach
+
+Technique
+
+Time Complexity
+
+Brute Force
+
+Category counting and Bubble Sort
+
+O(n × k + k²)
+
+Efficient
+
+HashMap and Merge Sort
+
+O(n + k log k) average
+
+9. Testing
+
+The project includes test programs to check the correctness of the implementations.
+
+Testing focuses on:
+
+Processing feedback records.
+
+Identifying complaint categories.
+
+Counting complaint frequencies.
+
+Sorting the results.
+
+Comparing brute-force and efficient outputs.
+
+10. Project Progress
+
+Module
+
+Description
+
+Status
+
+M1
+
+Hashing
+
+Completed
+
+M2
+
+Recursion
+
+Completed
+
+M3
+
+Sorting
+
+Implemented
+
+M4
+
+Assigned Technique
+
+Pending
+
+M5
+
+Binary Search
+
+Pending
+
+M6
+
+Assigned Technique
+
+Pending
+
+Integration
+
+Combining modules
+
+Pending
+
+Final Report
+
+Documentation
+
+Pending
+
+11. Expected Outcome
+
+The expected outcome is a system that can analyze hostel mess feedback, identify frequently occurring complaints, and organize the results using suitable data structures and algorithms.
+
+12. Faculty Guide
+
+N ShivaKrishnan
+Department of Computer Science and Engineering
+KLH University
+
+Project Name: MessVoice – Hostel Feedback Analyzer
+Course: Data Structures and Algorithms – I
+Team: T6
+
+Turning student feedback into meaningful insights through data structures and algorithms.
