@@ -1,0 +1,1001 @@
+FeedbackID,StudentID,Category,Feedback,Rating,Date
+F0001,S029,Taste,"Food needs more salt",2,2026-01-26
+F0002,S102,Food Variety,"Menu is good",3,2026-01-10
+F0003,S007,Service,"Service is very slow",1,2026-01-03
+F0004,S133,Food Variety,"Same food is served repeatedly",4,2026-01-16
+F0005,S117,Service,"Serving is good",3,2026-01-09
+F0006,S072,Water,"Water is not available",4,2026-01-10
+F0007,S026,Water,"Water is not available",2,2026-01-24
+F0008,S011,Service,"Food is served late",2,2026-01-29
+F0009,S159,Food Quality,"Food is fresh and good",5,2026-01-09
+F0010,S151,Food Variety,"More food varieties are needed",2,2026-01-19
+F0011,S109,Food Quality,"Food is fresh and good",5,2026-01-21
+F0012,S195,Water,"Water is not available",1,2026-01-28
+F0013,S119,Food Quality,"Food quality is poor",4,2026-01-24
+F0014,S191,Taste,"Food is too spicy",4,2026-01-20
+F0015,S057,Cleanliness,"Floor needs cleaning",4,2026-01-29
+F0016,S153,Food Quality,"Food quality is poor",3,2026-01-26
+F0017,S165,Water,"Water supply is good",3,2026-01-16
+F0018,S199,Food Variety,"More food varieties are needed",1,2026-01-17
+F0019,S168,Taste,"Food needs more salt",4,2026-01-02
+F0020,S175,Water,"Water supply is good",2,2026-01-08
+F0021,S062,Food Variety,"Menu is good",1,2026-01-17
+F0022,S171,Taste,"Food tastes good",5,2026-01-15
+F0023,S047,Cleanliness,"Dining area is not clean",3,2026-01-07
+F0024,S085,Cleanliness,"Floor needs cleaning",2,2026-01-04
+F0025,S016,Cleanliness,"Tables are clean",3,2026-01-14
+F0026,S176,Food Quality,"Food is not properly cooked",4,2026-01-28
+F0027,S191,Cleanliness,"Dining area is not clean",5,2026-01-24
+F0028,S100,Service,"Food is served late",5,2026-01-30
+F0029,S021,Cleanliness,"Floor needs cleaning",4,2026-01-03
+F0030,S139,Cleanliness,"Dining area is not clean",4,2026-01-12
+F0031,S058,Food Variety,"More food varieties are needed",3,2026-01-19
+F0032,S055,Food Quality,"Food is fresh and good",1,2026-01-25
+F0033,S167,Water,"Water supply is good",2,2026-01-28
+F0034,S158,Food Quality,"Food is fresh and good",5,2026-01-02
+F0035,S066,Cleanliness,"Tables are clean",4,2026-01-28
+F0036,S015,Taste,"Food needs more salt",1,2026-01-16
+F0037,S154,Food Quality,"Food is not properly cooked",3,2026-01-30
+F0038,S071,Food Variety,"More food varieties are needed",3,2026-01-29
+F0039,S180,Food Variety,"More food varieties are needed",2,2026-01-21
+F0040,S089,Food Variety,"More food varieties are needed",2,2026-01-21
+F0041,S049,Service,"Service is very slow",5,2026-01-11
+F0042,S166,Taste,"Food is too spicy",3,2026-01-14
+F0043,S193,Food Quality,"Food is not properly cooked",4,2026-01-28
+F0044,S142,Taste,"Food tastes good",1,2026-01-24
+F0045,S071,Water,"Water is not available",2,2026-01-19
+F0046,S164,Water,"Water supply is good",2,2026-01-14
+F0047,S038,Food Quality,"Food is fresh and good",4,2026-01-02
+F0048,S126,Water,"Water supply is good",4,2026-01-29
+F0049,S110,Food Variety,"Same food is served repeatedly",5,2026-01-21
+F0050,S115,Taste,"Food needs more salt",2,2026-01-25
+F0051,S178,Taste,"Food needs more salt",3,2026-01-07
+F0052,S186,Food Quality,"Food is not properly cooked",1,2026-01-01
+F0053,S085,Service,"Service is very slow",5,2026-01-07
+F0054,S085,Cleanliness,"Dining area is not clean",1,2026-01-15
+F0055,S190,Taste,"Food tastes good",2,2026-01-22
+F0056,S044,Food Quality,"Food is fresh and good",4,2026-01-29
+F0057,S067,Service,"Food is served late",4,2026-01-30
+F0058,S068,Water,"Drinking water is not clean",3,2026-01-20
+F0059,S058,Food Quality,"Food quality is poor",4,2026-01-05
+F0060,S157,Water,"Water supply is good",2,2026-01-05
+F0061,S177,Cleanliness,"Tables are clean",2,2026-01-30
+F0062,S130,Food Variety,"Same food is served repeatedly",5,2026-01-02
+F0063,S019,Food Quality,"Food is not properly cooked",1,2026-01-21
+F0064,S115,Cleanliness,"Tables are clean",2,2026-01-02
+F0065,S196,Food Quality,"Food is fresh and good",3,2026-01-04
+F0066,S110,Service,"Food is served late",4,2026-01-26
+F0067,S193,Food Variety,"More food varieties are needed",4,2026-01-28
+F0068,S172,Water,"Water supply is good",4,2026-01-23
+F0069,S145,Taste,"Food needs more salt",3,2026-01-08
+F0070,S189,Service,"Serving is good",1,2026-01-19
+F0071,S037,Taste,"Food tastes good",2,2026-01-15
+F0072,S179,Water,"Drinking water is not clean",3,2026-01-11
+F0073,S130,Service,"Food is served late",4,2026-01-11
+F0074,S064,Cleanliness,"Tables are clean",1,2026-01-30
+F0075,S152,Taste,"Food is too spicy",2,2026-01-10
+F0076,S117,Food Quality,"Food is fresh and good",2,2026-01-22
+F0077,S133,Water,"Water supply is good",1,2026-01-27
+F0078,S135,Service,"Food is served late",5,2026-01-24
+F0079,S071,Food Quality,"Food is fresh and good",4,2026-01-09
+F0080,S153,Water,"Drinking water is not clean",3,2026-01-06
+F0081,S156,Water,"Drinking water is not clean",5,2026-01-28
+F0082,S106,Food Variety,"More food varieties are needed",5,2026-01-02
+F0083,S147,Taste,"Food is too spicy",4,2026-01-24
+F0084,S082,Food Quality,"Food is fresh and good",1,2026-01-14
+F0085,S128,Food Quality,"Food is not properly cooked",1,2026-01-25
+F0086,S191,Food Variety,"Menu is good",3,2026-01-24
+F0087,S134,Service,"Serving is good",2,2026-01-25
+F0088,S041,Food Variety,"Menu is good",3,2026-01-08
+F0089,S104,Food Variety,"More food varieties are needed",1,2026-01-29
+F0090,S085,Food Variety,"Menu is good",5,2026-01-10
+F0091,S041,Cleanliness,"Tables are clean",1,2026-01-11
+F0092,S076,Food Quality,"Food is not properly cooked",3,2026-01-07
+F0093,S102,Food Quality,"Food quality is poor",1,2026-01-18
+F0094,S027,Food Quality,"Food quality is poor",5,2026-01-02
+F0095,S049,Food Variety,"Menu is good",4,2026-01-18
+F0096,S005,Food Quality,"Food is fresh and good",4,2026-01-25
+F0097,S169,Taste,"Food is too spicy",3,2026-01-11
+F0098,S197,Taste,"Food needs more salt",2,2026-01-03
+F0099,S001,Taste,"Food needs more salt",4,2026-01-04
+F0100,S032,Cleanliness,"Tables are clean",3,2026-01-30
+F0101,S029,Water,"Water supply is good",4,2026-01-10
+F0102,S004,Taste,"Food is too spicy",2,2026-01-23
+F0103,S089,Food Quality,"Food is fresh and good",2,2026-01-28
+F0104,S052,Food Quality,"Food quality is poor",3,2026-01-06
+F0105,S183,Water,"Water is not available",3,2026-01-25
+F0106,S185,Food Variety,"Menu is good",4,2026-01-22
+F0107,S197,Food Quality,"Food is fresh and good",4,2026-01-10
+F0108,S197,Taste,"Food needs more salt",1,2026-01-12
+F0109,S037,Food Quality,"Food is fresh and good",5,2026-01-23
+F0110,S054,Cleanliness,"Dining area is not clean",1,2026-01-10
+F0111,S193,Cleanliness,"Floor needs cleaning",1,2026-01-02
+F0112,S147,Service,"Food is served late",3,2026-01-24
+F0113,S019,Food Quality,"Food is fresh and good",4,2026-01-11
+F0114,S169,Service,"Food is served late",3,2026-01-02
+F0115,S152,Taste,"Food is too spicy",3,2026-01-22
+F0116,S155,Food Quality,"Food is fresh and good",5,2026-01-21
+F0117,S186,Cleanliness,"Floor needs cleaning",2,2026-01-26
+F0118,S069,Taste,"Food needs more salt",5,2026-01-09
+F0119,S036,Service,"Serving is good",4,2026-01-16
+F0120,S144,Water,"Drinking water is not clean",2,2026-01-08
+F0121,S122,Food Variety,"Menu is good",4,2026-01-21
+F0122,S134,Food Variety,"Same food is served repeatedly",2,2026-01-05
+F0123,S152,Food Variety,"More food varieties are needed",5,2026-01-16
+F0124,S196,Service,"Serving is good",4,2026-01-30
+F0125,S151,Cleanliness,"Floor needs cleaning",4,2026-01-14
+F0126,S177,Food Variety,"Same food is served repeatedly",4,2026-01-26
+F0127,S043,Food Variety,"Menu is good",4,2026-01-14
+F0128,S113,Taste,"Food is too spicy",5,2026-01-06
+F0129,S103,Taste,"Food is too spicy",3,2026-01-15
+F0130,S125,Cleanliness,"Dining area is not clean",2,2026-01-08
+F0131,S190,Service,"Food is served late",4,2026-01-01
+F0132,S079,Food Variety,"Menu is good",5,2026-01-28
+F0133,S026,Food Variety,"Menu is good",3,2026-01-15
+F0134,S058,Water,"Water is not available",1,2026-01-19
+F0135,S197,Food Quality,"Food is not properly cooked",4,2026-01-05
+F0136,S081,Taste,"Food is too spicy",4,2026-01-21
+F0137,S043,Water,"Water is not available",3,2026-01-23
+F0138,S100,Food Variety,"More food varieties are needed",3,2026-01-22
+F0139,S187,Service,"Service is very slow",3,2026-01-13
+F0140,S168,Water,"Water supply is good",1,2026-01-24
+F0141,S052,Cleanliness,"Floor needs cleaning",1,2026-01-08
+F0142,S148,Food Quality,"Food is not properly cooked",2,2026-01-17
+F0143,S159,Water,"Water supply is good",1,2026-01-05
+F0144,S050,Taste,"Food tastes good",5,2026-01-12
+F0145,S095,Food Variety,"More food varieties are needed",4,2026-01-26
+F0146,S075,Cleanliness,"Tables are clean",2,2026-01-24
+F0147,S139,Water,"Water is not available",1,2026-01-12
+F0148,S064,Cleanliness,"Dining area is not clean",2,2026-01-04
+F0149,S047,Taste,"Food is too spicy",2,2026-01-09
+F0150,S163,Cleanliness,"Floor needs cleaning",4,2026-01-08
+F0151,S179,Service,"Serving is good",2,2026-01-14
+F0152,S172,Water,"Water is not available",5,2026-01-23
+F0153,S054,Cleanliness,"Tables are clean",1,2026-01-05
+F0154,S084,Food Quality,"Food is fresh and good",3,2026-01-10
+F0155,S084,Cleanliness,"Dining area is not clean",1,2026-01-09
+F0156,S083,Taste,"Food needs more salt",4,2026-01-08
+F0157,S144,Food Variety,"Menu is good",1,2026-01-01
+F0158,S024,Water,"Drinking water is not clean",3,2026-01-22
+F0159,S115,Food Quality,"Food is not properly cooked",4,2026-01-07
+F0160,S164,Service,"Food is served late",1,2026-01-16
+F0161,S069,Food Variety,"Same food is served repeatedly",4,2026-01-04
+F0162,S051,Cleanliness,"Dining area is not clean",2,2026-01-30
+F0163,S117,Food Variety,"Same food is served repeatedly",1,2026-01-06
+F0164,S004,Water,"Water supply is good",3,2026-01-06
+F0165,S124,Food Quality,"Food is not properly cooked",5,2026-01-03
+F0166,S098,Cleanliness,"Tables are clean",3,2026-01-19
+F0167,S197,Food Variety,"Menu is good",1,2026-01-02
+F0168,S053,Service,"Service is very slow",1,2026-01-03
+F0169,S124,Food Variety,"Same food is served repeatedly",5,2026-01-18
+F0170,S182,Food Variety,"Menu is good",4,2026-01-05
+F0171,S056,Cleanliness,"Floor needs cleaning",5,2026-01-26
+F0172,S139,Food Variety,"Menu is good",4,2026-01-02
+F0173,S109,Food Quality,"Food is not properly cooked",3,2026-01-18
+F0174,S013,Taste,"Food tastes good",5,2026-01-13
+F0175,S173,Water,"Drinking water is not clean",3,2026-01-20
+F0176,S122,Taste,"Food needs more salt",3,2026-01-08
+F0177,S124,Water,"Water supply is good",5,2026-01-03
+F0178,S174,Water,"Drinking water is not clean",5,2026-01-28
+F0179,S105,Taste,"Food needs more salt",5,2026-01-05
+F0180,S007,Water,"Drinking water is not clean",5,2026-01-15
+F0181,S052,Taste,"Food tastes good",2,2026-01-21
+F0182,S070,Water,"Water is not available",1,2026-01-09
+F0183,S024,Food Variety,"Same food is served repeatedly",4,2026-01-15
+F0184,S073,Cleanliness,"Tables are clean",5,2026-01-13
+F0185,S152,Cleanliness,"Dining area is not clean",5,2026-01-27
+F0186,S171,Food Variety,"Same food is served repeatedly",2,2026-01-24
+F0187,S039,Cleanliness,"Floor needs cleaning",2,2026-01-18
+F0188,S187,Cleanliness,"Floor needs cleaning",3,2026-01-18
+F0189,S013,Service,"Serving is good",5,2026-01-02
+F0190,S076,Cleanliness,"Tables are clean",4,2026-01-08
+F0191,S021,Food Quality,"Food is not properly cooked",5,2026-01-06
+F0192,S073,Cleanliness,"Dining area is not clean",2,2026-01-04
+F0193,S086,Taste,"Food is too spicy",1,2026-01-14
+F0194,S059,Service,"Food is served late",5,2026-01-22
+F0195,S168,Water,"Water is not available",5,2026-01-09
+F0196,S157,Food Variety,"More food varieties are needed",5,2026-01-23
+F0197,S016,Taste,"Food is too spicy",3,2026-01-06
+F0198,S152,Water,"Drinking water is not clean",5,2026-01-21
+F0199,S132,Food Quality,"Food is fresh and good",5,2026-01-01
+F0200,S012,Taste,"Food needs more salt",2,2026-01-27
+F0201,S092,Cleanliness,"Dining area is not clean",1,2026-01-14
+F0202,S059,Service,"Serving is good",2,2026-01-01
+F0203,S127,Service,"Service is very slow",4,2026-01-06
+F0204,S018,Cleanliness,"Tables are clean",5,2026-01-11
+F0205,S044,Food Variety,"Menu is good",2,2026-01-19
+F0206,S197,Food Quality,"Food quality is poor",4,2026-01-22
+F0207,S040,Service,"Service is very slow",5,2026-01-19
+F0208,S062,Cleanliness,"Dining area is not clean",5,2026-01-28
+F0209,S133,Cleanliness,"Tables are clean",2,2026-01-20
+F0210,S036,Cleanliness,"Dining area is not clean",2,2026-01-07
+F0211,S191,Food Quality,"Food is not properly cooked",5,2026-01-22
+F0212,S026,Water,"Water is not available",5,2026-01-19
+F0213,S100,Food Quality,"Food is fresh and good",2,2026-01-10
+F0214,S113,Water,"Drinking water is not clean",5,2026-01-05
+F0215,S015,Service,"Serving is good",1,2026-01-25
+F0216,S139,Service,"Service is very slow",3,2026-01-27
+F0217,S052,Cleanliness,"Dining area is not clean",5,2026-01-23
+F0218,S063,Taste,"Food is too spicy",4,2026-01-01
+F0219,S150,Taste,"Food tastes good",1,2026-01-20
+F0220,S114,Taste,"Food is too spicy",3,2026-01-24
+F0221,S147,Water,"Water supply is good",4,2026-01-01
+F0222,S017,Water,"Drinking water is not clean",3,2026-01-24
+F0223,S134,Taste,"Food needs more salt",3,2026-01-30
+F0224,S133,Food Variety,"Menu is good",3,2026-01-12
+F0225,S165,Water,"Water is not available",5,2026-01-15
+F0226,S192,Taste,"Food needs more salt",4,2026-01-22
+F0227,S004,Food Quality,"Food quality is poor",4,2026-01-21
+F0228,S020,Cleanliness,"Tables are clean",5,2026-01-29
+F0229,S081,Water,"Water supply is good",1,2026-01-24
+F0230,S120,Taste,"Food needs more salt",1,2026-01-11
+F0231,S047,Taste,"Food tastes good",5,2026-01-20
+F0232,S075,Taste,"Food needs more salt",5,2026-01-07
+F0233,S064,Food Quality,"Food quality is poor",3,2026-01-25
+F0234,S134,Taste,"Food is too spicy",2,2026-01-08
+F0235,S075,Food Variety,"Same food is served repeatedly",1,2026-01-23
+F0236,S016,Cleanliness,"Tables are clean",2,2026-01-26
+F0237,S085,Service,"Serving is good",4,2026-01-30
+F0238,S113,Taste,"Food is too spicy",2,2026-01-16
+F0239,S012,Food Variety,"More food varieties are needed",1,2026-01-01
+F0240,S082,Service,"Food is served late",5,2026-01-01
+F0241,S031,Food Quality,"Food is not properly cooked",5,2026-01-06
+F0242,S145,Taste,"Food tastes good",4,2026-01-03
+F0243,S031,Food Variety,"More food varieties are needed",3,2026-01-09
+F0244,S055,Taste,"Food is too spicy",2,2026-01-11
+F0245,S123,Service,"Food is served late",2,2026-01-21
+F0246,S007,Food Quality,"Food is not properly cooked",2,2026-01-05
+F0247,S139,Taste,"Food needs more salt",5,2026-01-17
+F0248,S143,Food Quality,"Food is fresh and good",2,2026-01-16
+F0249,S109,Water,"Water supply is good",5,2026-01-05
+F0250,S107,Taste,"Food is too spicy",4,2026-01-05
+F0251,S117,Food Variety,"More food varieties are needed",2,2026-01-16
+F0252,S026,Food Variety,"Menu is good",5,2026-01-09
+F0253,S165,Food Variety,"Same food is served repeatedly",2,2026-01-10
+F0254,S116,Cleanliness,"Dining area is not clean",4,2026-01-28
+F0255,S025,Taste,"Food tastes good",2,2026-01-29
+F0256,S011,Service,"Service is very slow",2,2026-01-28
+F0257,S071,Food Quality,"Food is fresh and good",5,2026-01-06
+F0258,S039,Service,"Service is very slow",3,2026-01-10
+F0259,S070,Taste,"Food needs more salt",2,2026-01-13
+F0260,S158,Food Variety,"Menu is good",1,2026-01-07
+F0261,S107,Service,"Service is very slow",1,2026-01-04
+F0262,S023,Service,"Serving is good",1,2026-01-08
+F0263,S025,Food Variety,"More food varieties are needed",5,2026-01-30
+F0264,S181,Water,"Drinking water is not clean",3,2026-01-22
+F0265,S156,Service,"Service is very slow",3,2026-01-12
+F0266,S172,Taste,"Food tastes good",4,2026-01-21
+F0267,S162,Cleanliness,"Floor needs cleaning",5,2026-01-26
+F0268,S147,Taste,"Food tastes good",2,2026-01-13
+F0269,S197,Service,"Serving is good",1,2026-01-15
+F0270,S195,Taste,"Food is too spicy",5,2026-01-27
+F0271,S036,Food Variety,"More food varieties are needed",1,2026-01-28
+F0272,S075,Food Variety,"More food varieties are needed",4,2026-01-12
+F0273,S142,Food Variety,"Menu is good",2,2026-01-12
+F0274,S026,Cleanliness,"Floor needs cleaning",4,2026-01-09
+F0275,S103,Service,"Food is served late",3,2026-01-03
+F0276,S192,Food Quality,"Food is fresh and good",3,2026-01-22
+F0277,S149,Food Variety,"More food varieties are needed",3,2026-01-25
+F0278,S142,Water,"Drinking water is not clean",4,2026-01-01
+F0279,S104,Taste,"Food is too spicy",1,2026-01-01
+F0280,S129,Taste,"Food tastes good",5,2026-01-04
+F0281,S064,Water,"Water supply is good",2,2026-01-14
+F0282,S084,Food Quality,"Food is not properly cooked",3,2026-01-11
+F0283,S121,Taste,"Food needs more salt",4,2026-01-13
+F0284,S128,Service,"Food is served late",2,2026-01-04
+F0285,S040,Service,"Serving is good",4,2026-01-01
+F0286,S199,Food Quality,"Food quality is poor",1,2026-01-08
+F0287,S171,Taste,"Food needs more salt",5,2026-01-02
+F0288,S175,Service,"Food is served late",1,2026-01-15
+F0289,S016,Service,"Serving is good",3,2026-01-15
+F0290,S020,Taste,"Food tastes good",2,2026-01-01
+F0291,S112,Cleanliness,"Floor needs cleaning",4,2026-01-23
+F0292,S056,Food Variety,"Menu is good",5,2026-01-13
+F0293,S003,Service,"Service is very slow",3,2026-01-30
+F0294,S199,Food Variety,"Menu is good",3,2026-01-27
+F0295,S159,Food Quality,"Food quality is poor",2,2026-01-23
+F0296,S063,Cleanliness,"Dining area is not clean",1,2026-01-13
+F0297,S036,Service,"Food is served late",1,2026-01-01
+F0298,S129,Water,"Drinking water is not clean",3,2026-01-14
+F0299,S015,Taste,"Food tastes good",1,2026-01-26
+F0300,S078,Taste,"Food needs more salt",2,2026-01-22
+F0301,S055,Food Quality,"Food quality is poor",2,2026-01-18
+F0302,S041,Service,"Food is served late",5,2026-01-27
+F0303,S101,Food Quality,"Food is fresh and good",1,2026-01-06
+F0304,S004,Service,"Food is served late",1,2026-01-17
+F0305,S118,Taste,"Food tastes good",5,2026-01-01
+F0306,S147,Food Variety,"Same food is served repeatedly",5,2026-01-08
+F0307,S097,Water,"Drinking water is not clean",3,2026-01-01
+F0308,S066,Food Variety,"Same food is served repeatedly",2,2026-01-17
+F0309,S199,Service,"Food is served late",4,2026-01-24
+F0310,S066,Water,"Water is not available",2,2026-01-29
+F0311,S115,Water,"Drinking water is not clean",1,2026-01-08
+F0312,S188,Cleanliness,"Floor needs cleaning",2,2026-01-08
+F0313,S113,Food Quality,"Food is not properly cooked",1,2026-01-24
+F0314,S197,Taste,"Food is too spicy",2,2026-01-18
+F0315,S044,Service,"Food is served late",5,2026-01-01
+F0316,S064,Food Variety,"More food varieties are needed",1,2026-01-19
+F0317,S198,Food Quality,"Food quality is poor",5,2026-01-11
+F0318,S056,Water,"Drinking water is not clean",2,2026-01-24
+F0319,S120,Food Quality,"Food quality is poor",5,2026-01-29
+F0320,S126,Food Variety,"Menu is good",3,2026-01-10
+F0321,S131,Service,"Service is very slow",4,2026-01-14
+F0322,S066,Cleanliness,"Dining area is not clean",5,2026-01-08
+F0323,S200,Taste,"Food is too spicy",3,2026-01-12
+F0324,S140,Cleanliness,"Tables are clean",2,2026-01-25
+F0325,S020,Taste,"Food is too spicy",3,2026-01-02
+F0326,S118,Water,"Water is not available",2,2026-01-20
+F0327,S180,Food Quality,"Food is not properly cooked",2,2026-01-24
+F0328,S180,Water,"Water supply is good",1,2026-01-20
+F0329,S003,Taste,"Food needs more salt",5,2026-01-02
+F0330,S200,Food Variety,"More food varieties are needed",2,2026-01-23
+F0331,S134,Water,"Water is not available",1,2026-01-06
+F0332,S196,Cleanliness,"Tables are clean",2,2026-01-18
+F0333,S055,Cleanliness,"Tables are clean",3,2026-01-15
+F0334,S190,Cleanliness,"Floor needs cleaning",3,2026-01-18
+F0335,S098,Cleanliness,"Dining area is not clean",1,2026-01-13
+F0336,S137,Food Variety,"Same food is served repeatedly",3,2026-01-15
+F0337,S170,Service,"Serving is good",4,2026-01-30
+F0338,S192,Service,"Service is very slow",4,2026-01-15
+F0339,S155,Cleanliness,"Floor needs cleaning",5,2026-01-30
+F0340,S185,Service,"Food is served late",5,2026-01-07
+F0341,S148,Water,"Water supply is good",5,2026-01-29
+F0342,S005,Taste,"Food needs more salt",2,2026-01-15
+F0343,S112,Food Quality,"Food is not properly cooked",2,2026-01-07
+F0344,S012,Service,"Food is served late",2,2026-01-19
+F0345,S012,Food Quality,"Food is not properly cooked",1,2026-01-03
+F0346,S027,Food Variety,"Menu is good",2,2026-01-25
+F0347,S155,Food Quality,"Food is not properly cooked",5,2026-01-03
+F0348,S086,Water,"Water supply is good",3,2026-01-28
+F0349,S165,Cleanliness,"Dining area is not clean",1,2026-01-02
+F0350,S154,Taste,"Food tastes good",1,2026-01-26
+F0351,S123,Food Quality,"Food is not properly cooked",2,2026-01-27
+F0352,S019,Water,"Water is not available",4,2026-01-01
+F0353,S110,Food Quality,"Food is fresh and good",2,2026-01-08
+F0354,S182,Food Quality,"Food is fresh and good",1,2026-01-14
+F0355,S144,Cleanliness,"Tables are clean",4,2026-01-30
+F0356,S023,Water,"Water supply is good",5,2026-01-14
+F0357,S050,Food Variety,"More food varieties are needed",3,2026-01-13
+F0358,S135,Service,"Food is served late",4,2026-01-02
+F0359,S029,Service,"Serving is good",5,2026-01-07
+F0360,S064,Food Variety,"More food varieties are needed",5,2026-01-07
+F0361,S062,Food Quality,"Food quality is poor",2,2026-01-24
+F0362,S134,Cleanliness,"Floor needs cleaning",2,2026-01-15
+F0363,S099,Food Quality,"Food is not properly cooked",3,2026-01-23
+F0364,S018,Service,"Food is served late",3,2026-01-30
+F0365,S178,Service,"Food is served late",5,2026-01-02
+F0366,S078,Service,"Service is very slow",4,2026-01-06
+F0367,S072,Food Quality,"Food is not properly cooked",1,2026-01-07
+F0368,S007,Food Quality,"Food is fresh and good",5,2026-01-27
+F0369,S152,Service,"Serving is good",2,2026-01-01
+F0370,S148,Food Quality,"Food is fresh and good",3,2026-01-03
+F0371,S071,Service,"Serving is good",5,2026-01-23
+F0372,S065,Food Variety,"Menu is good",1,2026-01-16
+F0373,S096,Cleanliness,"Floor needs cleaning",4,2026-01-21
+F0374,S196,Food Variety,"Same food is served repeatedly",2,2026-01-28
+F0375,S170,Service,"Service is very slow",3,2026-01-05
+F0376,S110,Cleanliness,"Floor needs cleaning",5,2026-01-05
+F0377,S061,Food Quality,"Food is fresh and good",4,2026-01-12
+F0378,S098,Food Variety,"Same food is served repeatedly",4,2026-01-22
+F0379,S115,Service,"Service is very slow",4,2026-01-02
+F0380,S070,Food Quality,"Food quality is poor",2,2026-01-17
+F0381,S040,Taste,"Food needs more salt",5,2026-01-04
+F0382,S049,Service,"Food is served late",4,2026-01-28
+F0383,S032,Cleanliness,"Floor needs cleaning",3,2026-01-06
+F0384,S035,Service,"Food is served late",2,2026-01-23
+F0385,S099,Water,"Water supply is good",2,2026-01-03
+F0386,S019,Food Quality,"Food is not properly cooked",3,2026-01-11
+F0387,S134,Taste,"Food needs more salt",3,2026-01-10
+F0388,S029,Service,"Service is very slow",4,2026-01-23
+F0389,S025,Food Variety,"Same food is served repeatedly",1,2026-01-09
+F0390,S166,Food Quality,"Food is fresh and good",3,2026-01-22
+F0391,S165,Cleanliness,"Tables are clean",1,2026-01-06
+F0392,S192,Taste,"Food tastes good",4,2026-01-03
+F0393,S009,Water,"Drinking water is not clean",2,2026-01-21
+F0394,S135,Water,"Water supply is good",3,2026-01-21
+F0395,S098,Taste,"Food is too spicy",5,2026-01-22
+F0396,S157,Service,"Service is very slow",4,2026-01-18
+F0397,S003,Food Quality,"Food is fresh and good",5,2026-01-01
+F0398,S061,Service,"Service is very slow",4,2026-01-05
+F0399,S122,Service,"Service is very slow",4,2026-01-01
+F0400,S058,Food Quality,"Food is fresh and good",1,2026-01-03
+F0401,S122,Food Quality,"Food is not properly cooked",3,2026-01-20
+F0402,S196,Food Variety,"Menu is good",2,2026-01-05
+F0403,S027,Food Quality,"Food quality is poor",4,2026-01-16
+F0404,S062,Food Variety,"More food varieties are needed",3,2026-01-03
+F0405,S192,Food Variety,"More food varieties are needed",4,2026-01-01
+F0406,S124,Service,"Food is served late",1,2026-01-06
+F0407,S093,Water,"Water is not available",3,2026-01-05
+F0408,S181,Taste,"Food needs more salt",1,2026-01-30
+F0409,S135,Taste,"Food needs more salt",1,2026-01-21
+F0410,S085,Taste,"Food tastes good",2,2026-01-10
+F0411,S198,Cleanliness,"Floor needs cleaning",4,2026-01-19
+F0412,S140,Cleanliness,"Dining area is not clean",4,2026-01-07
+F0413,S020,Taste,"Food needs more salt",3,2026-01-20
+F0414,S050,Taste,"Food is too spicy",5,2026-01-18
+F0415,S005,Food Variety,"More food varieties are needed",4,2026-01-29
+F0416,S185,Service,"Food is served late",4,2026-01-08
+F0417,S087,Water,"Drinking water is not clean",1,2026-01-17
+F0418,S038,Food Variety,"More food varieties are needed",2,2026-01-30
+F0419,S116,Service,"Serving is good",5,2026-01-06
+F0420,S170,Water,"Drinking water is not clean",2,2026-01-08
+F0421,S166,Food Quality,"Food is fresh and good",2,2026-01-24
+F0422,S007,Taste,"Food tastes good",1,2026-01-18
+F0423,S041,Water,"Water supply is good",2,2026-01-14
+F0424,S031,Water,"Drinking water is not clean",4,2026-01-25
+F0425,S136,Food Variety,"Menu is good",1,2026-01-11
+F0426,S150,Service,"Service is very slow",2,2026-01-14
+F0427,S047,Cleanliness,"Tables are clean",5,2026-01-04
+F0428,S047,Water,"Drinking water is not clean",1,2026-01-16
+F0429,S126,Water,"Drinking water is not clean",4,2026-01-08
+F0430,S175,Service,"Food is served late",3,2026-01-16
+F0431,S013,Food Variety,"Menu is good",3,2026-01-13
+F0432,S156,Cleanliness,"Tables are clean",3,2026-01-15
+F0433,S164,Food Variety,"Same food is served repeatedly",5,2026-01-29
+F0434,S027,Service,"Service is very slow",5,2026-01-28
+F0435,S017,Taste,"Food tastes good",2,2026-01-06
+F0436,S156,Taste,"Food tastes good",5,2026-01-16
+F0437,S014,Taste,"Food is too spicy",5,2026-01-01
+F0438,S160,Water,"Water is not available",5,2026-01-26
+F0439,S190,Taste,"Food is too spicy",4,2026-01-05
+F0440,S005,Food Quality,"Food is fresh and good",5,2026-01-25
+F0441,S015,Food Variety,"Menu is good",5,2026-01-05
+F0442,S033,Taste,"Food tastes good",4,2026-01-11
+F0443,S122,Food Variety,"More food varieties are needed",3,2026-01-05
+F0444,S003,Food Variety,"Menu is good",4,2026-01-14
+F0445,S044,Water,"Water supply is good",1,2026-01-11
+F0446,S063,Cleanliness,"Tables are clean",3,2026-01-20
+F0447,S179,Cleanliness,"Floor needs cleaning",1,2026-01-19
+F0448,S073,Food Quality,"Food quality is poor",3,2026-01-13
+F0449,S053,Water,"Water supply is good",4,2026-01-09
+F0450,S043,Food Quality,"Food is not properly cooked",5,2026-01-16
+F0451,S088,Food Quality,"Food is not properly cooked",2,2026-01-06
+F0452,S122,Food Quality,"Food is not properly cooked",3,2026-01-03
+F0453,S060,Food Quality,"Food quality is poor",1,2026-01-20
+F0454,S166,Food Quality,"Food is fresh and good",5,2026-01-03
+F0455,S188,Taste,"Food is too spicy",5,2026-01-13
+F0456,S178,Cleanliness,"Dining area is not clean",2,2026-01-20
+F0457,S135,Food Quality,"Food quality is poor",3,2026-01-05
+F0458,S088,Food Variety,"Menu is good",1,2026-01-13
+F0459,S054,Cleanliness,"Dining area is not clean",3,2026-01-15
+F0460,S013,Taste,"Food is too spicy",3,2026-01-24
+F0461,S119,Water,"Water supply is good",5,2026-01-29
+F0462,S193,Food Variety,"More food varieties are needed",4,2026-01-26
+F0463,S037,Taste,"Food is too spicy",2,2026-01-09
+F0464,S172,Food Quality,"Food quality is poor",2,2026-01-02
+F0465,S028,Service,"Food is served late",3,2026-01-26
+F0466,S127,Food Quality,"Food quality is poor",5,2026-01-19
+F0467,S111,Cleanliness,"Dining area is not clean",3,2026-01-14
+F0468,S167,Food Variety,"Menu is good",5,2026-01-27
+F0469,S057,Food Quality,"Food quality is poor",4,2026-01-11
+F0470,S124,Water,"Water is not available",3,2026-01-30
+F0471,S185,Service,"Serving is good",4,2026-01-08
+F0472,S051,Service,"Serving is good",5,2026-01-01
+F0473,S073,Water,"Drinking water is not clean",2,2026-01-04
+F0474,S186,Food Variety,"Menu is good",1,2026-01-02
+F0475,S137,Cleanliness,"Tables are clean",1,2026-01-09
+F0476,S153,Service,"Service is very slow",2,2026-01-28
+F0477,S052,Service,"Serving is good",1,2026-01-20
+F0478,S182,Food Variety,"More food varieties are needed",4,2026-01-22
+F0479,S072,Food Variety,"More food varieties are needed",3,2026-01-26
+F0480,S200,Service,"Service is very slow",3,2026-01-19
+F0481,S019,Taste,"Food tastes good",4,2026-01-21
+F0482,S102,Food Variety,"Menu is good",3,2026-01-26
+F0483,S037,Cleanliness,"Dining area is not clean",5,2026-01-19
+F0484,S096,Food Variety,"Menu is good",2,2026-01-19
+F0485,S103,Cleanliness,"Dining area is not clean",5,2026-01-30
+F0486,S152,Food Quality,"Food quality is poor",4,2026-01-03
+F0487,S043,Taste,"Food needs more salt",3,2026-01-01
+F0488,S188,Cleanliness,"Tables are clean",3,2026-01-26
+F0489,S113,Cleanliness,"Tables are clean",4,2026-01-25
+F0490,S016,Food Quality,"Food quality is poor",4,2026-01-12
+F0491,S107,Food Quality,"Food quality is poor",1,2026-01-16
+F0492,S107,Taste,"Food is too spicy",3,2026-01-15
+F0493,S147,Food Quality,"Food is fresh and good",5,2026-01-14
+F0494,S006,Taste,"Food needs more salt",3,2026-01-19
+F0495,S021,Service,"Food is served late",1,2026-01-17
+F0496,S195,Taste,"Food is too spicy",3,2026-01-11
+F0497,S036,Food Variety,"Menu is good",3,2026-01-15
+F0498,S161,Cleanliness,"Dining area is not clean",1,2026-01-09
+F0499,S087,Taste,"Food is too spicy",5,2026-01-29
+F0500,S002,Water,"Drinking water is not clean",5,2026-01-23
+F0501,S074,Food Variety,"Same food is served repeatedly",1,2026-01-08
+F0502,S156,Cleanliness,"Tables are clean",3,2026-01-05
+F0503,S097,Cleanliness,"Floor needs cleaning",4,2026-01-16
+F0504,S186,Food Variety,"Menu is good",2,2026-01-26
+F0505,S137,Service,"Serving is good",2,2026-01-28
+F0506,S059,Food Quality,"Food is not properly cooked",1,2026-01-07
+F0507,S073,Food Quality,"Food is fresh and good",1,2026-01-20
+F0508,S152,Service,"Food is served late",1,2026-01-15
+F0509,S048,Service,"Serving is good",2,2026-01-08
+F0510,S113,Cleanliness,"Floor needs cleaning",3,2026-01-11
+F0511,S016,Food Variety,"Same food is served repeatedly",5,2026-01-26
+F0512,S105,Food Quality,"Food quality is poor",5,2026-01-06
+F0513,S099,Service,"Serving is good",5,2026-01-17
+F0514,S034,Water,"Water is not available",2,2026-01-10
+F0515,S046,Food Variety,"Menu is good",5,2026-01-05
+F0516,S066,Cleanliness,"Tables are clean",5,2026-01-16
+F0517,S116,Food Quality,"Food quality is poor",5,2026-01-23
+F0518,S152,Water,"Drinking water is not clean",3,2026-01-12
+F0519,S026,Service,"Serving is good",3,2026-01-20
+F0520,S178,Cleanliness,"Tables are clean",4,2026-01-19
+F0521,S027,Food Quality,"Food is not properly cooked",3,2026-01-19
+F0522,S060,Service,"Serving is good",2,2026-01-10
+F0523,S002,Taste,"Food tastes good",2,2026-01-26
+F0524,S037,Food Quality,"Food is not properly cooked",4,2026-01-06
+F0525,S181,Cleanliness,"Dining area is not clean",2,2026-01-05
+F0526,S049,Service,"Food is served late",2,2026-01-28
+F0527,S041,Service,"Service is very slow",4,2026-01-05
+F0528,S175,Cleanliness,"Floor needs cleaning",3,2026-01-07
+F0529,S050,Water,"Drinking water is not clean",1,2026-01-24
+F0530,S040,Service,"Service is very slow",3,2026-01-26
+F0531,S111,Food Variety,"Same food is served repeatedly",4,2026-01-28
+F0532,S043,Taste,"Food is too spicy",4,2026-01-14
+F0533,S183,Taste,"Food is too spicy",2,2026-01-29
+F0534,S028,Water,"Water is not available",2,2026-01-27
+F0535,S123,Taste,"Food is too spicy",1,2026-01-27
+F0536,S071,Taste,"Food needs more salt",2,2026-01-20
+F0537,S122,Taste,"Food is too spicy",4,2026-01-13
+F0538,S009,Water,"Water supply is good",2,2026-01-23
+F0539,S124,Cleanliness,"Floor needs cleaning",4,2026-01-04
+F0540,S062,Cleanliness,"Floor needs cleaning",4,2026-01-07
+F0541,S133,Service,"Service is very slow",1,2026-01-29
+F0542,S158,Cleanliness,"Dining area is not clean",1,2026-01-11
+F0543,S086,Water,"Water is not available",4,2026-01-23
+F0544,S009,Taste,"Food needs more salt",4,2026-01-29
+F0545,S114,Water,"Drinking water is not clean",5,2026-01-06
+F0546,S076,Water,"Water is not available",5,2026-01-15
+F0547,S041,Food Quality,"Food is not properly cooked",3,2026-01-06
+F0548,S130,Food Variety,"Menu is good",2,2026-01-10
+F0549,S117,Food Variety,"More food varieties are needed",1,2026-01-26
+F0550,S097,Food Variety,"More food varieties are needed",5,2026-01-18
+F0551,S140,Cleanliness,"Floor needs cleaning",2,2026-01-14
+F0552,S151,Service,"Food is served late",5,2026-01-02
+F0553,S105,Water,"Water supply is good",5,2026-01-13
+F0554,S013,Service,"Food is served late",2,2026-01-07
+F0555,S063,Food Quality,"Food quality is poor",1,2026-01-27
+F0556,S063,Service,"Service is very slow",1,2026-01-27
+F0557,S169,Cleanliness,"Floor needs cleaning",2,2026-01-28
+F0558,S120,Taste,"Food needs more salt",3,2026-01-19
+F0559,S134,Food Variety,"Same food is served repeatedly",3,2026-01-17
+F0560,S011,Water,"Water is not available",2,2026-01-02
+F0561,S007,Food Quality,"Food is fresh and good",1,2026-01-02
+F0562,S190,Service,"Serving is good",4,2026-01-21
+F0563,S154,Food Variety,"Menu is good",5,2026-01-06
+F0564,S068,Taste,"Food is too spicy",5,2026-01-09
+F0565,S162,Service,"Service is very slow",2,2026-01-27
+F0566,S040,Service,"Food is served late",5,2026-01-04
+F0567,S194,Taste,"Food needs more salt",5,2026-01-27
+F0568,S181,Water,"Water is not available",3,2026-01-16
+F0569,S089,Water,"Drinking water is not clean",1,2026-01-15
+F0570,S056,Service,"Service is very slow",4,2026-01-15
+F0571,S176,Water,"Water supply is good",5,2026-01-10
+F0572,S197,Service,"Service is very slow",2,2026-01-16
+F0573,S149,Water,"Drinking water is not clean",2,2026-01-21
+F0574,S112,Service,"Service is very slow",3,2026-01-19
+F0575,S031,Service,"Service is very slow",1,2026-01-09
+F0576,S051,Taste,"Food tastes good",2,2026-01-04
+F0577,S036,Food Variety,"Same food is served repeatedly",3,2026-01-02
+F0578,S191,Service,"Serving is good",1,2026-01-19
+F0579,S009,Cleanliness,"Floor needs cleaning",2,2026-01-13
+F0580,S182,Cleanliness,"Tables are clean",1,2026-01-04
+F0581,S136,Service,"Service is very slow",3,2026-01-01
+F0582,S001,Food Variety,"Same food is served repeatedly",1,2026-01-16
+F0583,S165,Cleanliness,"Tables are clean",1,2026-01-11
+F0584,S007,Service,"Service is very slow",2,2026-01-30
+F0585,S014,Food Quality,"Food is fresh and good",4,2026-01-02
+F0586,S002,Cleanliness,"Tables are clean",4,2026-01-28
+F0587,S086,Service,"Serving is good",3,2026-01-24
+F0588,S173,Food Quality,"Food is not properly cooked",2,2026-01-02
+F0589,S148,Food Variety,"Menu is good",4,2026-01-13
+F0590,S062,Food Variety,"Menu is good",1,2026-01-01
+F0591,S024,Water,"Drinking water is not clean",1,2026-01-15
+F0592,S004,Cleanliness,"Dining area is not clean",1,2026-01-26
+F0593,S178,Service,"Serving is good",4,2026-01-17
+F0594,S096,Food Variety,"Same food is served repeatedly",4,2026-01-26
+F0595,S116,Taste,"Food tastes good",2,2026-01-14
+F0596,S155,Service,"Food is served late",1,2026-01-23
+F0597,S178,Food Variety,"Menu is good",2,2026-01-19
+F0598,S125,Water,"Water supply is good",1,2026-01-26
+F0599,S059,Taste,"Food needs more salt",5,2026-01-26
+F0600,S192,Food Variety,"More food varieties are needed",2,2026-01-21
+F0601,S130,Cleanliness,"Floor needs cleaning",3,2026-01-03
+F0602,S083,Service,"Food is served late",2,2026-01-02
+F0603,S160,Water,"Water supply is good",2,2026-01-09
+F0604,S106,Taste,"Food needs more salt",5,2026-01-07
+F0605,S135,Food Quality,"Food quality is poor",4,2026-01-17
+F0606,S171,Cleanliness,"Dining area is not clean",5,2026-01-18
+F0607,S166,Service,"Serving is good",1,2026-01-05
+F0608,S067,Water,"Water is not available",3,2026-01-17
+F0609,S173,Food Variety,"Menu is good",5,2026-01-27
+F0610,S128,Water,"Water supply is good",3,2026-01-21
+F0611,S145,Cleanliness,"Floor needs cleaning",1,2026-01-05
+F0612,S024,Service,"Serving is good",2,2026-01-09
+F0613,S121,Cleanliness,"Tables are clean",3,2026-01-01
+F0614,S075,Food Variety,"More food varieties are needed",2,2026-01-04
+F0615,S186,Service,"Food is served late",2,2026-01-15
+F0616,S119,Cleanliness,"Tables are clean",1,2026-01-03
+F0617,S192,Taste,"Food tastes good",2,2026-01-10
+F0618,S061,Taste,"Food tastes good",3,2026-01-02
+F0619,S139,Service,"Serving is good",2,2026-01-24
+F0620,S098,Taste,"Food tastes good",4,2026-01-15
+F0621,S153,Food Variety,"Menu is good",5,2026-01-13
+F0622,S168,Water,"Water supply is good",4,2026-01-30
+F0623,S074,Taste,"Food needs more salt",1,2026-01-02
+F0624,S109,Water,"Water is not available",5,2026-01-20
+F0625,S030,Taste,"Food needs more salt",1,2026-01-07
+F0626,S001,Food Variety,"More food varieties are needed",1,2026-01-26
+F0627,S024,Service,"Serving is good",1,2026-01-24
+F0628,S082,Cleanliness,"Tables are clean",5,2026-01-13
+F0629,S088,Food Variety,"More food varieties are needed",3,2026-01-27
+F0630,S077,Cleanliness,"Tables are clean",1,2026-01-19
+F0631,S161,Water,"Water is not available",3,2026-01-25
+F0632,S029,Cleanliness,"Tables are clean",4,2026-01-09
+F0633,S057,Taste,"Food tastes good",1,2026-01-06
+F0634,S007,Taste,"Food is too spicy",3,2026-01-11
+F0635,S167,Food Variety,"Menu is good",3,2026-01-03
+F0636,S105,Food Variety,"More food varieties are needed",2,2026-01-30
+F0637,S092,Service,"Service is very slow",4,2026-01-13
+F0638,S140,Food Quality,"Food quality is poor",5,2026-01-02
+F0639,S080,Cleanliness,"Tables are clean",1,2026-01-07
+F0640,S022,Taste,"Food is too spicy",3,2026-01-03
+F0641,S112,Water,"Water supply is good",5,2026-01-28
+F0642,S139,Cleanliness,"Dining area is not clean",5,2026-01-16
+F0643,S143,Food Variety,"Menu is good",3,2026-01-16
+F0644,S181,Cleanliness,"Floor needs cleaning",4,2026-01-15
+F0645,S082,Water,"Drinking water is not clean",1,2026-01-05
+F0646,S132,Water,"Drinking water is not clean",2,2026-01-01
+F0647,S023,Water,"Water supply is good",5,2026-01-15
+F0648,S138,Food Quality,"Food quality is poor",2,2026-01-09
+F0649,S033,Taste,"Food is too spicy",2,2026-01-13
+F0650,S171,Food Quality,"Food quality is poor",2,2026-01-24
+F0651,S074,Food Variety,"Same food is served repeatedly",2,2026-01-02
+F0652,S052,Food Quality,"Food is not properly cooked",4,2026-01-05
+F0653,S044,Food Quality,"Food is fresh and good",2,2026-01-19
+F0654,S184,Cleanliness,"Tables are clean",1,2026-01-25
+F0655,S120,Food Quality,"Food quality is poor",2,2026-01-12
+F0656,S099,Service,"Service is very slow",3,2026-01-29
+F0657,S110,Taste,"Food is too spicy",1,2026-01-19
+F0658,S022,Service,"Food is served late",1,2026-01-17
+F0659,S188,Food Quality,"Food quality is poor",5,2026-01-19
+F0660,S086,Food Variety,"Same food is served repeatedly",4,2026-01-02
+F0661,S082,Water,"Water is not available",1,2026-01-24
+F0662,S190,Cleanliness,"Floor needs cleaning",3,2026-01-03
+F0663,S097,Food Quality,"Food quality is poor",5,2026-01-06
+F0664,S112,Food Quality,"Food is not properly cooked",2,2026-01-11
+F0665,S034,Food Quality,"Food is fresh and good",5,2026-01-02
+F0666,S032,Food Quality,"Food quality is poor",4,2026-01-03
+F0667,S099,Cleanliness,"Floor needs cleaning",3,2026-01-03
+F0668,S086,Food Quality,"Food is not properly cooked",1,2026-01-11
+F0669,S170,Cleanliness,"Dining area is not clean",4,2026-01-27
+F0670,S189,Food Variety,"More food varieties are needed",3,2026-01-08
+F0671,S112,Taste,"Food tastes good",2,2026-01-19
+F0672,S120,Water,"Water is not available",4,2026-01-13
+F0673,S162,Cleanliness,"Dining area is not clean",4,2026-01-03
+F0674,S044,Food Variety,"Menu is good",5,2026-01-04
+F0675,S102,Cleanliness,"Tables are clean",2,2026-01-30
+F0676,S105,Food Quality,"Food is fresh and good",2,2026-01-16
+F0677,S001,Food Variety,"More food varieties are needed",3,2026-01-21
+F0678,S118,Food Quality,"Food quality is poor",2,2026-01-19
+F0679,S055,Food Quality,"Food is not properly cooked",4,2026-01-25
+F0680,S076,Food Quality,"Food quality is poor",5,2026-01-23
+F0681,S198,Service,"Serving is good",2,2026-01-26
+F0682,S199,Cleanliness,"Floor needs cleaning",3,2026-01-08
+F0683,S191,Food Quality,"Food is fresh and good",2,2026-01-05
+F0684,S133,Service,"Food is served late",2,2026-01-21
+F0685,S017,Water,"Water is not available",4,2026-01-17
+F0686,S084,Cleanliness,"Dining area is not clean",5,2026-01-26
+F0687,S087,Taste,"Food is too spicy",5,2026-01-19
+F0688,S089,Service,"Food is served late",5,2026-01-27
+F0689,S151,Food Quality,"Food is not properly cooked",5,2026-01-29
+F0690,S099,Taste,"Food is too spicy",4,2026-01-22
+F0691,S035,Cleanliness,"Floor needs cleaning",4,2026-01-06
+F0692,S051,Taste,"Food is too spicy",1,2026-01-01
+F0693,S155,Cleanliness,"Floor needs cleaning",5,2026-01-05
+F0694,S179,Food Variety,"Same food is served repeatedly",3,2026-01-24
+F0695,S143,Service,"Serving is good",5,2026-01-07
+F0696,S051,Food Variety,"Menu is good",1,2026-01-20
+F0697,S168,Cleanliness,"Dining area is not clean",4,2026-01-16
+F0698,S185,Cleanliness,"Floor needs cleaning",3,2026-01-13
+F0699,S031,Taste,"Food is too spicy",5,2026-01-11
+F0700,S181,Food Quality,"Food quality is poor",4,2026-01-29
+F0701,S108,Service,"Food is served late",2,2026-01-09
+F0702,S060,Taste,"Food is too spicy",2,2026-01-15
+F0703,S147,Taste,"Food tastes good",3,2026-01-25
+F0704,S075,Food Quality,"Food is not properly cooked",4,2026-01-03
+F0705,S007,Food Quality,"Food quality is poor",4,2026-01-10
+F0706,S150,Food Variety,"Same food is served repeatedly",3,2026-01-29
+F0707,S010,Food Quality,"Food is fresh and good",5,2026-01-26
+F0708,S096,Taste,"Food tastes good",5,2026-01-18
+F0709,S154,Taste,"Food is too spicy",3,2026-01-23
+F0710,S079,Food Variety,"Same food is served repeatedly",3,2026-01-21
+F0711,S047,Water,"Drinking water is not clean",5,2026-01-09
+F0712,S170,Taste,"Food is too spicy",2,2026-01-12
+F0713,S107,Taste,"Food is too spicy",4,2026-01-29
+F0714,S054,Water,"Water supply is good",4,2026-01-25
+F0715,S087,Service,"Service is very slow",5,2026-01-18
+F0716,S043,Food Variety,"More food varieties are needed",3,2026-01-19
+F0717,S165,Water,"Water is not available",1,2026-01-18
+F0718,S150,Service,"Serving is good",3,2026-01-21
+F0719,S163,Water,"Drinking water is not clean",2,2026-01-20
+F0720,S059,Water,"Water is not available",2,2026-01-28
+F0721,S077,Cleanliness,"Floor needs cleaning",2,2026-01-19
+F0722,S076,Water,"Water supply is good",4,2026-01-15
+F0723,S001,Cleanliness,"Dining area is not clean",3,2026-01-21
+F0724,S077,Taste,"Food needs more salt",3,2026-01-24
+F0725,S095,Food Variety,"More food varieties are needed",4,2026-01-10
+F0726,S161,Cleanliness,"Dining area is not clean",3,2026-01-30
+F0727,S189,Water,"Water supply is good",3,2026-01-10
+F0728,S061,Cleanliness,"Dining area is not clean",3,2026-01-02
+F0729,S128,Food Variety,"More food varieties are needed",4,2026-01-19
+F0730,S039,Food Variety,"More food varieties are needed",5,2026-01-26
+F0731,S006,Taste,"Food tastes good",3,2026-01-13
+F0732,S162,Service,"Food is served late",4,2026-01-02
+F0733,S094,Food Quality,"Food quality is poor",1,2026-01-20
+F0734,S116,Cleanliness,"Floor needs cleaning",4,2026-01-29
+F0735,S101,Food Variety,"Same food is served repeatedly",5,2026-01-08
+F0736,S021,Food Variety,"Same food is served repeatedly",3,2026-01-06
+F0737,S051,Cleanliness,"Dining area is not clean",3,2026-01-28
+F0738,S029,Food Variety,"Menu is good",5,2026-01-10
+F0739,S079,Water,"Water is not available",2,2026-01-06
+F0740,S142,Service,"Food is served late",2,2026-01-06
+F0741,S151,Food Variety,"Menu is good",3,2026-01-04
+F0742,S097,Food Quality,"Food is not properly cooked",3,2026-01-17
+F0743,S010,Food Quality,"Food is not properly cooked",4,2026-01-17
+F0744,S055,Taste,"Food tastes good",3,2026-01-08
+F0745,S027,Food Variety,"Menu is good",1,2026-01-18
+F0746,S196,Food Variety,"Menu is good",1,2026-01-04
+F0747,S132,Cleanliness,"Floor needs cleaning",1,2026-01-20
+F0748,S088,Food Quality,"Food quality is poor",3,2026-01-22
+F0749,S155,Cleanliness,"Dining area is not clean",2,2026-01-02
+F0750,S028,Food Quality,"Food is not properly cooked",2,2026-01-12
+F0751,S023,Service,"Food is served late",3,2026-01-03
+F0752,S046,Service,"Food is served late",1,2026-01-15
+F0753,S099,Cleanliness,"Floor needs cleaning",4,2026-01-18
+F0754,S124,Food Quality,"Food is fresh and good",5,2026-01-09
+F0755,S154,Cleanliness,"Floor needs cleaning",3,2026-01-05
+F0756,S192,Food Quality,"Food is fresh and good",1,2026-01-29
+F0757,S139,Taste,"Food needs more salt",3,2026-01-26
+F0758,S042,Water,"Water supply is good",1,2026-01-21
+F0759,S042,Taste,"Food needs more salt",2,2026-01-27
+F0760,S183,Food Variety,"Same food is served repeatedly",2,2026-01-14
+F0761,S134,Food Variety,"Same food is served repeatedly",5,2026-01-28
+F0762,S134,Cleanliness,"Dining area is not clean",5,2026-01-05
+F0763,S102,Taste,"Food tastes good",4,2026-01-20
+F0764,S137,Service,"Service is very slow",3,2026-01-22
+F0765,S133,Service,"Food is served late",4,2026-01-19
+F0766,S105,Food Variety,"Menu is good",1,2026-01-10
+F0767,S153,Taste,"Food is too spicy",1,2026-01-14
+F0768,S066,Taste,"Food is too spicy",3,2026-01-09
+F0769,S081,Taste,"Food tastes good",3,2026-01-09
+F0770,S087,Food Quality,"Food is not properly cooked",5,2026-01-15
+F0771,S185,Service,"Serving is good",5,2026-01-22
+F0772,S135,Cleanliness,"Dining area is not clean",2,2026-01-27
+F0773,S118,Cleanliness,"Floor needs cleaning",4,2026-01-04
+F0774,S170,Taste,"Food is too spicy",5,2026-01-26
+F0775,S164,Cleanliness,"Dining area is not clean",1,2026-01-03
+F0776,S136,Food Variety,"More food varieties are needed",3,2026-01-24
+F0777,S036,Water,"Drinking water is not clean",2,2026-01-28
+F0778,S005,Water,"Water supply is good",2,2026-01-08
+F0779,S043,Water,"Water supply is good",1,2026-01-01
+F0780,S105,Cleanliness,"Dining area is not clean",1,2026-01-12
+F0781,S031,Taste,"Food is too spicy",5,2026-01-28
+F0782,S017,Water,"Water supply is good",1,2026-01-03
+F0783,S160,Food Quality,"Food is not properly cooked",2,2026-01-10
+F0784,S077,Food Variety,"More food varieties are needed",2,2026-01-23
+F0785,S095,Service,"Food is served late",5,2026-01-16
+F0786,S023,Food Quality,"Food is not properly cooked",4,2026-01-28
+F0787,S162,Food Quality,"Food is not properly cooked",4,2026-01-16
+F0788,S144,Food Variety,"More food varieties are needed",1,2026-01-26
+F0789,S162,Taste,"Food is too spicy",5,2026-01-18
+F0790,S147,Water,"Water is not available",4,2026-01-23
+F0791,S056,Cleanliness,"Dining area is not clean",4,2026-01-09
+F0792,S023,Food Quality,"Food is fresh and good",2,2026-01-30
+F0793,S070,Water,"Water supply is good",4,2026-01-07
+F0794,S081,Taste,"Food is too spicy",2,2026-01-10
+F0795,S026,Taste,"Food is too spicy",1,2026-01-15
+F0796,S077,Taste,"Food is too spicy",2,2026-01-30
+F0797,S124,Water,"Water is not available",2,2026-01-11
+F0798,S055,Food Quality,"Food is fresh and good",1,2026-01-12
+F0799,S019,Water,"Water supply is good",3,2026-01-15
+F0800,S037,Food Variety,"More food varieties are needed",1,2026-01-18
+F0801,S063,Water,"Drinking water is not clean",1,2026-01-03
+F0802,S094,Food Quality,"Food is not properly cooked",4,2026-01-04
+F0803,S052,Food Quality,"Food quality is poor",5,2026-01-01
+F0804,S071,Food Quality,"Food quality is poor",5,2026-01-11
+F0805,S058,Service,"Service is very slow",5,2026-01-29
+F0806,S109,Cleanliness,"Dining area is not clean",3,2026-01-10
+F0807,S147,Food Quality,"Food quality is poor",3,2026-01-06
+F0808,S064,Taste,"Food tastes good",3,2026-01-07
+F0809,S168,Food Variety,"Same food is served repeatedly",1,2026-01-11
+F0810,S164,Water,"Water is not available",3,2026-01-30
+F0811,S089,Cleanliness,"Floor needs cleaning",4,2026-01-10
+F0812,S026,Food Quality,"Food is not properly cooked",5,2026-01-25
+F0813,S197,Cleanliness,"Floor needs cleaning",1,2026-01-11
+F0814,S106,Service,"Food is served late",5,2026-01-22
+F0815,S057,Cleanliness,"Floor needs cleaning",3,2026-01-05
+F0816,S181,Food Quality,"Food is fresh and good",3,2026-01-17
+F0817,S187,Service,"Service is very slow",3,2026-01-23
+F0818,S003,Food Quality,"Food is not properly cooked",3,2026-01-11
+F0819,S101,Cleanliness,"Floor needs cleaning",1,2026-01-24
+F0820,S129,Food Quality,"Food quality is poor",1,2026-01-29
+F0821,S192,Food Variety,"Same food is served repeatedly",2,2026-01-02
+F0822,S153,Water,"Drinking water is not clean",4,2026-01-26
+F0823,S003,Water,"Water is not available",4,2026-01-16
+F0824,S008,Food Quality,"Food quality is poor",4,2026-01-12
+F0825,S060,Food Variety,"More food varieties are needed",4,2026-01-14
+F0826,S141,Cleanliness,"Floor needs cleaning",4,2026-01-10
+F0827,S062,Food Variety,"Same food is served repeatedly",2,2026-01-26
+F0828,S004,Food Variety,"Menu is good",3,2026-01-19
+F0829,S119,Cleanliness,"Dining area is not clean",1,2026-01-22
+F0830,S034,Taste,"Food is too spicy",2,2026-01-09
+F0831,S152,Service,"Service is very slow",3,2026-01-05
+F0832,S130,Food Variety,"Menu is good",2,2026-01-30
+F0833,S119,Food Variety,"Same food is served repeatedly",4,2026-01-20
+F0834,S159,Taste,"Food is too spicy",3,2026-01-06
+F0835,S060,Food Quality,"Food is not properly cooked",3,2026-01-09
+F0836,S041,Taste,"Food needs more salt",4,2026-01-28
+F0837,S023,Food Variety,"More food varieties are needed",2,2026-01-25
+F0838,S031,Food Variety,"Menu is good",1,2026-01-27
+F0839,S112,Water,"Drinking water is not clean",3,2026-01-22
+F0840,S004,Water,"Drinking water is not clean",2,2026-01-09
+F0841,S156,Cleanliness,"Dining area is not clean",3,2026-01-01
+F0842,S190,Service,"Serving is good",3,2026-01-11
+F0843,S072,Taste,"Food is too spicy",4,2026-01-12
+F0844,S007,Food Quality,"Food is not properly cooked",4,2026-01-20
+F0845,S170,Taste,"Food needs more salt",5,2026-01-02
+F0846,S137,Water,"Water is not available",5,2026-01-25
+F0847,S023,Cleanliness,"Floor needs cleaning",1,2026-01-30
+F0848,S081,Water,"Water supply is good",4,2026-01-11
+F0849,S012,Taste,"Food needs more salt",1,2026-01-16
+F0850,S146,Service,"Food is served late",3,2026-01-19
+F0851,S119,Food Variety,"More food varieties are needed",2,2026-01-24
+F0852,S006,Service,"Serving is good",3,2026-01-16
+F0853,S178,Water,"Water supply is good",4,2026-01-13
+F0854,S087,Cleanliness,"Floor needs cleaning",4,2026-01-13
+F0855,S040,Food Variety,"More food varieties are needed",1,2026-01-22
+F0856,S103,Taste,"Food needs more salt",5,2026-01-28
+F0857,S035,Food Quality,"Food is not properly cooked",4,2026-01-25
+F0858,S062,Taste,"Food tastes good",5,2026-01-13
+F0859,S126,Water,"Water is not available",2,2026-01-17
+F0860,S192,Food Variety,"Same food is served repeatedly",5,2026-01-06
+F0861,S114,Food Quality,"Food is fresh and good",4,2026-01-19
+F0862,S095,Food Quality,"Food quality is poor",3,2026-01-01
+F0863,S044,Food Quality,"Food is not properly cooked",3,2026-01-30
+F0864,S046,Taste,"Food is too spicy",3,2026-01-03
+F0865,S174,Service,"Food is served late",4,2026-01-07
+F0866,S021,Water,"Water supply is good",5,2026-01-28
+F0867,S141,Water,"Water is not available",5,2026-01-13
+F0868,S043,Food Quality,"Food is not properly cooked",1,2026-01-19
+F0869,S066,Service,"Serving is good",1,2026-01-10
+F0870,S170,Taste,"Food needs more salt",5,2026-01-19
+F0871,S090,Food Quality,"Food is not properly cooked",4,2026-01-01
+F0872,S023,Cleanliness,"Floor needs cleaning",2,2026-01-16
+F0873,S195,Food Quality,"Food is fresh and good",5,2026-01-17
+F0874,S190,Taste,"Food is too spicy",4,2026-01-28
+F0875,S165,Cleanliness,"Dining area is not clean",3,2026-01-28
+F0876,S004,Food Variety,"More food varieties are needed",5,2026-01-13
+F0877,S153,Taste,"Food is too spicy",1,2026-01-03
+F0878,S172,Food Variety,"Menu is good",2,2026-01-10
+F0879,S173,Taste,"Food tastes good",3,2026-01-27
+F0880,S021,Service,"Service is very slow",1,2026-01-29
+F0881,S022,Cleanliness,"Dining area is not clean",4,2026-01-09
+F0882,S177,Service,"Serving is good",3,2026-01-01
+F0883,S020,Taste,"Food is too spicy",5,2026-01-25
+F0884,S197,Service,"Service is very slow",3,2026-01-15
+F0885,S050,Food Quality,"Food is fresh and good",2,2026-01-08
+F0886,S001,Service,"Serving is good",2,2026-01-30
+F0887,S027,Food Variety,"Same food is served repeatedly",1,2026-01-13
+F0888,S127,Service,"Serving is good",5,2026-01-18
+F0889,S200,Water,"Drinking water is not clean",3,2026-01-29
+F0890,S199,Taste,"Food tastes good",5,2026-01-22
+F0891,S014,Taste,"Food needs more salt",5,2026-01-12
+F0892,S047,Service,"Food is served late",5,2026-01-04
+F0893,S082,Cleanliness,"Floor needs cleaning",5,2026-01-27
+F0894,S136,Water,"Water is not available",4,2026-01-18
+F0895,S106,Food Variety,"Same food is served repeatedly",1,2026-01-19
+F0896,S124,Service,"Serving is good",2,2026-01-19
+F0897,S047,Taste,"Food tastes good",5,2026-01-30
+F0898,S029,Water,"Water is not available",5,2026-01-23
+F0899,S195,Food Quality,"Food is not properly cooked",3,2026-01-13
+F0900,S159,Service,"Serving is good",4,2026-01-27
+F0901,S150,Food Variety,"Menu is good",4,2026-01-18
+F0902,S075,Food Variety,"Menu is good",5,2026-01-13
+F0903,S058,Water,"Water is not available",1,2026-01-29
+F0904,S149,Cleanliness,"Floor needs cleaning",2,2026-01-27
+F0905,S003,Taste,"Food is too spicy",5,2026-01-03
+F0906,S105,Food Quality,"Food quality is poor",3,2026-01-22
+F0907,S021,Cleanliness,"Tables are clean",1,2026-01-19
+F0908,S157,Cleanliness,"Tables are clean",5,2026-01-25
+F0909,S102,Food Quality,"Food quality is poor",1,2026-01-09
+F0910,S021,Service,"Food is served late",5,2026-01-05
+F0911,S112,Cleanliness,"Dining area is not clean",4,2026-01-20
+F0912,S078,Cleanliness,"Tables are clean",3,2026-01-02
+F0913,S188,Service,"Food is served late",5,2026-01-24
+F0914,S035,Service,"Service is very slow",4,2026-01-06
+F0915,S160,Water,"Drinking water is not clean",4,2026-01-05
+F0916,S120,Food Quality,"Food quality is poor",2,2026-01-09
+F0917,S054,Water,"Drinking water is not clean",1,2026-01-09
+F0918,S163,Service,"Serving is good",4,2026-01-14
+F0919,S111,Food Variety,"Menu is good",4,2026-01-21
+F0920,S013,Food Variety,"More food varieties are needed",1,2026-01-04
+F0921,S191,Service,"Service is very slow",5,2026-01-04
+F0922,S005,Water,"Water is not available",5,2026-01-19
+F0923,S041,Cleanliness,"Tables are clean",2,2026-01-02
+F0924,S131,Food Quality,"Food is not properly cooked",3,2026-01-05
+F0925,S098,Food Quality,"Food quality is poor",2,2026-01-02
+F0926,S147,Taste,"Food is too spicy",5,2026-01-15
+F0927,S102,Food Variety,"Menu is good",2,2026-01-15
+F0928,S064,Water,"Drinking water is not clean",4,2026-01-28
+F0929,S200,Taste,"Food is too spicy",1,2026-01-29
+F0930,S027,Cleanliness,"Floor needs cleaning",4,2026-01-27
+F0931,S138,Service,"Serving is good",4,2026-01-30
+F0932,S019,Taste,"Food tastes good",2,2026-01-30
+F0933,S135,Food Quality,"Food is fresh and good",3,2026-01-16
+F0934,S135,Taste,"Food needs more salt",2,2026-01-19
+F0935,S159,Taste,"Food tastes good",1,2026-01-16
+F0936,S067,Taste,"Food is too spicy",3,2026-01-19
+F0937,S054,Water,"Drinking water is not clean",1,2026-01-01
+F0938,S131,Water,"Water supply is good",2,2026-01-16
+F0939,S170,Food Variety,"More food varieties are needed",4,2026-01-11
+F0940,S078,Cleanliness,"Tables are clean",5,2026-01-06
+F0941,S094,Food Quality,"Food is fresh and good",1,2026-01-03
+F0942,S130,Service,"Food is served late",1,2026-01-16
+F0943,S123,Food Variety,"Same food is served repeatedly",3,2026-01-26
+F0944,S199,Food Quality,"Food is fresh and good",2,2026-01-13
+F0945,S084,Cleanliness,"Dining area is not clean",2,2026-01-06
+F0946,S093,Water,"Water supply is good",2,2026-01-03
+F0947,S071,Water,"Drinking water is not clean",1,2026-01-09
+F0948,S012,Cleanliness,"Tables are clean",1,2026-01-08
+F0949,S090,Taste,"Food is too spicy",2,2026-01-13
+F0950,S017,Water,"Water supply is good",2,2026-01-25
+F0951,S017,Food Quality,"Food quality is poor",1,2026-01-10
+F0952,S004,Taste,"Food is too spicy",1,2026-01-09
+F0953,S139,Food Quality,"Food quality is poor",1,2026-01-06
+F0954,S139,Service,"Food is served late",4,2026-01-23
+F0955,S149,Cleanliness,"Tables are clean",4,2026-01-30
+F0956,S033,Cleanliness,"Tables are clean",5,2026-01-27
+F0957,S038,Cleanliness,"Dining area is not clean",1,2026-01-27
+F0958,S011,Food Variety,"More food varieties are needed",4,2026-01-23
+F0959,S005,Water,"Water is not available",2,2026-01-28
+F0960,S111,Service,"Service is very slow",3,2026-01-28
+F0961,S027,Cleanliness,"Tables are clean",3,2026-01-25
+F0962,S050,Food Variety,"Same food is served repeatedly",5,2026-01-11
+F0963,S086,Food Variety,"More food varieties are needed",2,2026-01-27
+F0964,S073,Service,"Serving is good",4,2026-01-28
+F0965,S081,Water,"Water is not available",4,2026-01-13
+F0966,S145,Taste,"Food needs more salt",4,2026-01-04
+F0967,S011,Taste,"Food needs more salt",4,2026-01-15
+F0968,S180,Cleanliness,"Floor needs cleaning",2,2026-01-16
+F0969,S153,Food Quality,"Food quality is poor",5,2026-01-12
+F0970,S191,Food Quality,"Food is fresh and good",1,2026-01-17
+F0971,S154,Cleanliness,"Floor needs cleaning",5,2026-01-01
+F0972,S090,Taste,"Food is too spicy",5,2026-01-26
+F0973,S092,Food Variety,"Same food is served repeatedly",2,2026-01-29
+F0974,S150,Service,"Serving is good",2,2026-01-10
+F0975,S051,Taste,"Food is too spicy",3,2026-01-19
+F0976,S181,Service,"Food is served late",1,2026-01-14
+F0977,S072,Taste,"Food tastes good",3,2026-01-09
+F0978,S163,Taste,"Food tastes good",4,2026-01-29
+F0979,S045,Food Quality,"Food quality is poor",3,2026-01-04
+F0980,S086,Taste,"Food needs more salt",1,2026-01-08
+F0981,S192,Food Quality,"Food is fresh and good",2,2026-01-23
+F0982,S151,Cleanliness,"Dining area is not clean",4,2026-01-16
+F0983,S196,Taste,"Food is too spicy",5,2026-01-01
+F0984,S176,Food Quality,"Food quality is poor",1,2026-01-04
+F0985,S178,Taste,"Food tastes good",3,2026-01-18
+F0986,S191,Water,"Drinking water is not clean",4,2026-01-14
+F0987,S037,Service,"Food is served late",3,2026-01-22
+F0988,S133,Service,"Service is very slow",3,2026-01-12
+F0989,S091,Service,"Service is very slow",2,2026-01-13
+F0990,S156,Water,"Water supply is good",4,2026-01-14
+F0991,S163,Food Variety,"Same food is served repeatedly",4,2026-01-11
+F0992,S013,Food Quality,"Food quality is poor",2,2026-01-07
+F0993,S021,Cleanliness,"Floor needs cleaning",1,2026-01-26
+F0994,S063,Food Quality,"Food is fresh and good",4,2026-01-18
+F0995,S067,Service,"Service is very slow",4,2026-01-20
+F0996,S046,Water,"Drinking water is not clean",3,2026-01-27
+F0997,S073,Water,"Drinking water is not clean",3,2026-01-07
+F0998,S077,Cleanliness,"Floor needs cleaning",3,2026-01-22
+F0999,S098,Food Quality,"Food is not properly cooked",4,2026-01-30
+F1000,S157,Food Variety,"Menu is good",2,2026-01-11
